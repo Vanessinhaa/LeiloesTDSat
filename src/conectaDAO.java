@@ -9,7 +9,8 @@ public class conectaDAO {
         Connection conn = null;
 
         try {
-            String url = "jdbc:mysql://localhost/uc11?useSSL=false";
+
+String url = "jdbc:mysql://localhost/uc11?useSSL=false&allowPublicKeyRetrieval=true";
             String usuario = "root";
             String senha = System.getenv("DB_PASSWORD");
 
