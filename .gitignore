@@ -1,0 +1,9 @@
+# Arquivos privados do NetBeans
+nbproject/private/
+
+# Arquivos compilados
+build/
+
+# Arquivos temporários
+*.log
+*.tmp
